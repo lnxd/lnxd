@@ -12,7 +12,7 @@ Most of my time goes into an ML-driven trading system, which is private. The pub
 
 ## Older work
 
-In 2021 I made a few Docker images for Unraid, including some for crypto mining. The mining ones are archived now.
+In 2021 I made a few Docker images for Unraid. [docker-github-backup](https://github.com/lnxd/docker-github-backup), based on [abusesa/github-backup](https://github.com/abusesa/github-backup), has the most downloads. It's archived now, along with the mining ones.
 
 ## Contributions
 
